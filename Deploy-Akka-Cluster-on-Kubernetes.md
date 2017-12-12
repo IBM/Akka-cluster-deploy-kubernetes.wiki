@@ -1,14 +1,14 @@
 # Short Name
 
-Name of the journey
+Deploy Akka Cluster on Kubernetes
 
 # Short Description
 
-Short description of the journey
+
 
 # Offering Type
 
-Cognitive | Cloud | Emerging Tech
+Cloud
 
 # Introduction
 
@@ -16,7 +16,7 @@ Two sentence introduction
 
 # Author
 
-By Author A and Author B
+Andy Shi
 
 # Code
 
@@ -32,9 +32,7 @@ By Author A and Author B
 
 # Overview
 
-Two to three sentences about what the journey does and uses.
-
-When the reader has completed this journey, they will understand how to:
+Akka cluster is a fault-tolerant peer-to-peer cluster membership service. It manages resilience & elasticity of its members. Kubernetes, an open-source solution for container orchestration, also manages resilience & elasticity of containers in general. In this code pattern, we'll have the first taste of how to deploy Akka cluster on Kubernetes. 
 
 * goal 1
 * goal 2
