@@ -27,12 +27,14 @@ In this code pattern, we will take an scala Akka application and deploy it to Ku
 5. Try out the scaling of Akka cluster
 
 ## Technologies
-Containers:   
-Container Orchestration:   
-Scala:   
+* Containers: Virtual software objects that include all the elements that an app needs to run. 
+* Container Orchestration: Automating the deployment, scaling and management of containerized applications. 
+
+## Components
+* Kubernetes Cluster: Create and manage your own cloud infrastructure and use Kubernetes as your container orchestration engine. 
 
 ## Blogs
-
+[Deploy Akka cluster on Kubernetes](http://developer.ibm.com/code/?p=29423&preview=1&_ppp=71e65cf590)
 ## References
    
 
