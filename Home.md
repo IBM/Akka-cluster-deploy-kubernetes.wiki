@@ -36,6 +36,10 @@ In this code pattern, we will walk through the steps to deploy an Akka cluster o
 
 ## Blogs
 [Deploy Akka cluster on Kubernetes](http://developer.ibm.com/code/?p=29423&preview=1&_ppp=71e65cf590)
-## References
+## Links
+[IBM Container Service](https://www.ibm.com/cloud/container-service)
+[Akka](https://akka.io/)
+[Lightbend](https://www.lightbend.com/)
+[Kubernetes](https://kubernetes.io/)
    
 
