@@ -15,7 +15,8 @@ Akka Cluster is a fault-tolerant peer-to-peer cluster membership service. Kubern
 ## Video
 
 ## Overview
-In this code pattern, we will take an scala Akka application and deploy it to Kubernetes cluster. We will walk step by step of the process. During which we will also discuss the challenges in deploying Akka to Kubernetes and the solution to that. Also we will show how Kubernetes can manage Akka cluster scale.  
+Recently, more and more developers are trying out Akka. Before using any frameworks like Play and Lagom, most people normally start with the built-in Actor system. Due to different design perspectives, it is not that straightforward to deploy an Akka cluster on Kubernetes.   
+In this code pattern, we will walk through the steps to deploy an Akka cluster on Kubernetes. During which we will also discuss the challenges in deploying Akka to Kubernetes and the solution to that. In the end we will showcase how Kubernetes can seamlessly manage Akka cluster scaling with built in Akka functionalities.
 
 ## Flow
 ![test](https://github.com/IBM/Akka-cluster-deploy-kubernetes/blob/master/Akka.png)
