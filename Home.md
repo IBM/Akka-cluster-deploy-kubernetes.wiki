@@ -19,7 +19,7 @@ Recently, more and more developers are trying out Akka. Before using any framewo
 In this code pattern, we will walk through the steps to deploy an Akka cluster on Kubernetes. During which we will also discuss the challenges in deploying Akka to Kubernetes and the solution to that. In the end we will showcase how Kubernetes can seamlessly manage Akka cluster scaling with built in Akka functionalities.
 
 ## Flow
-![test](https://github.com/IBM/Akka-cluster-deploy-kubernetes/blob/master/Akka.png)
+![flow](https://media.github.ibm.com/user/1650/files/3ad7cfd0-161b-11e8-9f5e-3324668e4739)
 
 1. Add tools to the the Docker base image   
 2. Use sbt to build the sample app into docker image   
